@@ -1,0 +1,37 @@
+# Secrets — NEVER commit
+.env
+agent_config.yaml
+google_service_account.json
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+*.egg-info/
+.pytest_cache/
+_smoke_test.py
+
+# uv
+.uv/
+uv.lock
+
+# Node / dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Live runtime artifacts (regenerated each run)
+events/incident_log.json
+events/fix_actions/*.json
+events/communications/*.json
+events/reports/*.json
+trigger_scan.flag
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+opsghost.fleet.pid

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "BIZ-001",
+    "name": "Ahmed's Electronics",
+    "owner_name": "Ahmed",
+    "whatsapp": "+923001234567",
+    "email": "ahmed@shop.com",
+    "sheet_id": "demo",
+    "business_type": "Online Store",
+    "monitors": [
+      "stock",
+      "orders",
+      "tickets",
+      "cashflow"
+    ],
+    "alert_channels": [
+      "whatsapp",
+      "email"
+    ],
+    "scan_seconds": 60,
+    "active": true,
+    "created_at": "2026-06-18T12:29:27.832162+00:00"
+  },
+  {
+    "id": "BIZ-002",
+    "name": "Electronics",
+    "owner_name": "Ahmed",
+    "whatsapp": "+923023047816",
+    "email": "magsihammad2005@gmail.com",
+    "business_type": "Online Store",
+    "sheet_id": "1qjAGmnGY5Y0zVay5JSrPIfI5wT__sjaTt-cJTiY2OYY",
+    "monitors": [
+      "stock",
+      "orders",
+      "tickets",
+      "cashflow"
+    ],
+    "alert_channels": [
+      "whatsapp",
+      "email"
+    ],
+    "scan_seconds": 60,
+    "active": true,
+    "created_at": "2026-06-18T12:32:14.266504+00:00"
+  },
+  {
+    "id": "BIZ-003",
+    "name": "Electronics",
+    "owner_name": "Ali",
+    "whatsapp": "031234567",
+    "email": "electronics@gmail.com",
+    "business_type": "Online Store",
+    "sheet_id": "1Xmk3MUQLByBuAGknjsMDIf2l8TfN5ofhuUAhbxkNMzw",
+    "monitors": [
+      "stock",
+      "orders",
+      "tickets",
+      "cashflow"
+    ],
+    "alert_channels": [
+      "whatsapp",
+      "email"
+    ],
+    "scan_seconds": 60,
+    "active": true,
+    "created_at": "2026-06-18T18:37:46.613989+00:00"
+  }
+]

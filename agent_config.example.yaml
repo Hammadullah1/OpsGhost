@@ -1,0 +1,31 @@
+# Copy to agent_config.yaml and paste each agent's UUID + API key from app.band.ai.
+# Create 5 remote agents in Band, add all 5 to ONE shared room, put that room id in .env
+# as BAND_ROOM_ID. The `name` here MUST match the agent's registered name exactly so
+# @mentions route correctly. NEVER commit agent_config.yaml.
+
+agents:
+  watchdog:
+    name: "Watchdog"
+    agent_id: "00000000-0000-0000-0000-000000000001"
+    api_key: "band_xxxxxxxxxxxxxxxxxxxx"
+  investigator:
+    name: "Investigator"
+    agent_id: "00000000-0000-0000-0000-000000000002"
+    api_key: "band_xxxxxxxxxxxxxxxxxxxx"
+  financial:
+    name: "Financial"
+    agent_id: "00000000-0000-0000-0000-000000000006"
+    api_key: "band_xxxxxxxxxxxxxxxxxxxx"
+    groq_key: "gsk_xxxxxxxxxxxxxxxxxxxx"
+  fixer:
+    name: "Fixer"
+    agent_id: "00000000-0000-0000-0000-000000000003"
+    api_key: "band_xxxxxxxxxxxxxxxxxxxx"
+  comms:
+    name: "Comms"
+    agent_id: "00000000-0000-0000-0000-000000000004"
+    api_key: "band_xxxxxxxxxxxxxxxxxxxx"
+  reporter:
+    name: "Reporter"
+    agent_id: "00000000-0000-0000-0000-000000000005"
+    api_key: "band_xxxxxxxxxxxxxxxxxxxx"

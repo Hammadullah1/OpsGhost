@@ -1,0 +1,24 @@
+[project]
+name = "opsghost"
+version = "1.0.0"
+description = "OpsGhost - Autonomous Business Operations System (Band Hackathon 2026)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "band-sdk[langgraph]>=1.0.0",
+    "langchain-groq>=0.2.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "google-api-python-client>=2.0.0",
+    "google-auth>=2.0.0",
+    "gspread>=6.0.0",
+    "sendgrid>=6.11.0",
+    "twilio>=9.0.0",
+    "httpx>=0.24.0",
+    "python-multipart>=0.0.9",
+]
+
+[tool.uv]
+package = false
